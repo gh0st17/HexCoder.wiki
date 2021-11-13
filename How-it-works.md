@@ -4,8 +4,8 @@ Encryption processor based on **Exclusive or (XOR)**. Is a logical operation tha
 
 ### XOR truth table
 ```
-| Input | Output    10110110
-| A | B |_______    XOR
+| Input |           10110110
+| A | B | Output|   XOR
 | 0 | 0 |   0   |   01111010
 | 0 | 1 |   1   |   =
 | 1 | 0 |   1   |   11001010
@@ -18,7 +18,7 @@ When encrypting file, you can use a passphrase as a key, and the XOR operation o
 
 Actions are an additional way of protecting a file. Arithmetic or logical actions, defined by a special file, are applied on each byte of the file. Actions provide more options to protect a file.
 
-An action file can be created manually in a program OR any other file can be used as such, the program itself will determine the appropriate byte pair sequence to create each action. If no action is found in the file, the program will stop.
+An action file can be created manually in a program **OR** any other file can be used as such, the program itself will determine the appropriate byte pair sequence to create each action. If no action is found in the file, the program will stop.
 
 The actions are applied on each byte.
 
@@ -28,4 +28,23 @@ The actions are applied on each byte.
 - Inverse (~)
 - XOR (^)
 - Left cyclic shift (<)
-- Right cyclic shift  (>)
+- Right cyclic shift (>)
+
+
+### NOT(Inverse) truth table
+```
+| Input |         ~(01101010) = 10010101
+|   A   |  ~A   |
+|   0   |   1   |
+|   1   |   0   |
+```
+
+### Cyclic shift
+
+```
+10011000 RoR 2 = 00100110
+10011000 RoL 5 = 00010011
+For 8 bits variable:
+A >> 8 = A >> 0 = A
+A cyclic shift by a multiple of the number of digits does not change the number.
+```

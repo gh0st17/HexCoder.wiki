@@ -51,7 +51,7 @@ A cyclic shift by a multiple of the number of digits does not change the number.
 
 # Passphrase hash
 
-Password hashing is used in the software **not to protect the password**, but to generate a string of varying lengths.
+Passphrase hashing is used in the software **not to protect the password**, but to generate a string of varying lengths.
 
 ### Available hash algorithms
 

@@ -31,7 +31,7 @@ The actions are applied on each byte.
 - Right cyclic shift (>)
 
 
-### NOT(Inverse) truth table
+### NOT (Inverse) truth table
 ```
 | Input |         ~(01101010) = 10010101
 |   A   |  ~A   |

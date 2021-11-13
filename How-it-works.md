@@ -39,13 +39,13 @@ The actions are applied on each byte.
 |   1   |   0   |
 ```
 
-### Cyclic shift
+### Cyclic shift (RoR and RoL)
 
 ```
 10011000 RoR 2 = 00100110
 10011000 RoL 5 = 00010011
 For 8 bits variable:
-A >> 8 = A << 8 = A << 0 = A >> 0 = A
+A RoR 8 = A RoL 8 = A RoR 0 = A RoL 0 = A
 A cyclic shift by a multiple of the number of digits does not change the number.
 ```
 

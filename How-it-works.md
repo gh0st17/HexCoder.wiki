@@ -48,3 +48,13 @@ For 8 bits variable:
 A >> 8 = A >> 0 = A
 A cyclic shift by a multiple of the number of digits does not change the number.
 ```
+
+# Passphrase hash
+
+Password hashing is used in the software **not to protect the password**, but to generate a string of varying lengths.
+
+### Available hash algorithms
+
+- MD5
+- SHA256
+- SHA512

@@ -34,7 +34,7 @@ The actions are applied on each byte.
 ### NOT (Inverse) truth table
 ```
 | Input |         ~(01101010) = 10010101
-|   A   |  ~A   |
+|   A   |  ~A   | Note: 01101010 XOR 11111111 have same effect
 |   0   |   1   |
 |   1   |   0   |
 ```

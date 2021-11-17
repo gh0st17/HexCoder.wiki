@@ -8,7 +8,8 @@ Usage: /cygdrive/c/Users/aleks/Desktop/HexCoder-GCC [-m {p|a|b}] [-d {e|d}] [--h
 -b,                     Block size as power of two. Default 28 (256Mb)
 -f, --file              File path
 -a, --actions           Actions file path
--t,                     Threads count from 1 to 4. Default 4-c, --create            Open menu for creating and save actions
+-t,                     Threads count from 1 to 4. Default 4
+-c, --create            Open menu for creating and save actions
                         Parameters above will be ignore
     --view              View actions
                         Parameters above will be ignore

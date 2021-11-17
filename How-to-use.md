@@ -1,14 +1,14 @@
 # Programm help
 
 ```
-Usage: HexCoder-MSVC.exe [-m {p|a|b}] [-d {e|d}] [--hash {None|MD5|SHA256|SHA512}] [-b blockSize] {-f filePath} [-a actionsFilePath] | -c | --view | -h
+Usage: /cygdrive/c/Users/aleks/Desktop/HexCoder-GCC [-m {p|a|b}] [-d {e|d}] [--hash {None|MD5|SHA256|SHA512}] [-b blockSize] {-f filePath} [-a actionsFilePath] [-t threadsCount] | -c | --view | -h
 -m, --method            p - Password, a - Actions, b - Both. Default Password
--d, --direction         e - Encrypt, d - Decrypt. Default Encrypt
+-d, --decrypt           Decrypt mode. Default Encrypt (unset)
     --hash              Hash algorithm for password. Default is SHA256
 -b,                     Block size as power of two. Default 28 (256Mb)
 -f, --file              File path
 -a, --actions           Actions file path
--c, --create            Open menu for creating and save actions
+-t,                     Threads count from 1 to 4. Default 4-c, --create            Open menu for creating and save actions
                         Parameters above will be ignore
     --view              View actions
                         Parameters above will be ignore
@@ -27,7 +27,7 @@ Or using relative paths
 
 Decrypt file
   
-`.\HexCoder-MSVC.exe -d d -m b -a actions.hca --hash SHA512 -f file.ext`
+`.\HexCoder-MSVC.exe -d -m b -a actions.hca --hash SHA512 -f file.ext`
 
 Create actions
 

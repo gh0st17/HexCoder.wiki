@@ -8,7 +8,7 @@ Encryption processor based on **Exclusive or (XOR)**. Is a logical operation tha
 | A | B | Output|   XOR
 | 0 | 0 |   0   |   01111010
 | 0 | 1 |   1   |   =
-| 1 | 0 |   1   |   11001111
+| 1 | 0 |   1   |   11001101
 | 1 | 1 |   0   |
 ```
 

@@ -1,7 +1,7 @@
 # Programm help
 
 ```
-Usage: /cygdrive/c/Users/aleks/Desktop/HexCoder-GCC [-m {p|a|b}] [-d {e|d}] [--hash {None|MD5|SHA256|SHA512}] [-b blockSize] {-f filePath} [-a actionsFilePath] [-t threadsCount] | -c | --view | -h
+Usage: HexCoder-MSVC.exe [-m {p|a|b}] [-d {e|d}] [--hash {None|MD5|SHA256|SHA512}] [-b blockSize] {-f filePath} [-a actionsFilePath] [-t threadsCount] | -c | --view | -h
 -m, --method            p - Password, a - Actions, b - Both. Default Password
 -d, --decrypt           Decrypt mode. Default Encrypt (unset)
     --hash              Hash algorithm for password. Default is SHA256

@@ -1,14 +1,15 @@
 # Programm help
 
 ```
-Usage: HexCoder-MSVC.exe [-m {p|a|b}] [-d {e|d}] [--hash {None|MD5|SHA256|SHA512}] [-b blockSize] {-f filePath} [-a actionsFilePath] [-t threadsCount] | -c | --view | -h
+Usage: HexCoder-MSVC.exe [-m {p|a|b}] [-d] [--hash {None|MD5|SHA256|SHA512}] [-b blockSize] {-f filePath} [-a actionsFilePath] [-t threadsCount] [-v] | -c | --view | -h
 -m, --method            p - Password, a - Actions, b - Both. Default Password
 -d, --decrypt           Decrypt mode. Default Encrypt (unset)
     --hash              Hash algorithm for password. Default is SHA256
 -b,                     Block size as power of two. Default 28 (256Mb)
 -f, --file              File path
 -a, --actions           Actions file path
--t,                     Threads count from 1 to SYSTEM_AVAILABLE. Default SYSTEM_AVAILABLE
+-t,                     Threads count from 1 to 4. Default 4
+-v, --verbose           Print threads info
 -c, --create            Open menu for creating and save actions
                         Parameters above will be ignore
     --view              View actions
